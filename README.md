@@ -1,11 +1,11 @@
 # FLOP testnet measurements · Degenerd
 
 Independent GPU operator on the FLOP testnet. Same handle on GitHub and in the FLOP community chats.
-I run my cards together with a partner operator, and we share our findings openly.
+I compare notes with other operators and share what I find.
 
 ## What we do
 
-- **Mining with the official worker.** One GPU, one miner account. Organic traffic only: no sessions paid by our own accounts.
+- **Mining with the official worker.** One GPU, one miner account, all addresses listed below.
 - **Helping make the worker more reliable.** We investigate worker issues (sessions, data availability, settlements, transaction handling, calibration), report them upstream with on-chain evidence, and share fixes with other operators.
 - **Measuring from the chain.** Every figure below comes from finalized blocks, read by our own indexer. We use no self-reported numbers.
 
