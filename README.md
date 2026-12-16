@@ -23,6 +23,11 @@ Snapshot: 16 Dec 2026, about 21:00 UTC. G_n per hour is the 24-hour average.
 | RTX 3090 Ti | Qwen3-4B | `5EPVdF3N8v58CrH41dMn4vauN7ffBq1zr3nZGcFJJntFNfqf` | 39,780 | 2.8M | 70 |
 | RTX PRO 6000 Max-Q | Qwen3-14B | `5CK4NEQCA6d2FaMFXkN1Se4oFSkfnxvGpbVnUGsrkZ7y6SfV` | awaiting initial calibration | - | - |
 
+## Transfers between our own accounts
+
+- 16 Dec 2026, block 1,503,981: 25,000 FLOP sent from our RTX 3090 Ti account (`5GeJut…`) to our RTX PRO 6000 Max-Q account (`5CK4NE…`), which then self-staked 24,500 FLOP to register.
+- Our accounts only move FLOP between themselves for stakes and transaction fees. They never buy sessions from our own miners.
+
 ## How we measure
 
 - **G_n**: `aggregate_gn` of `ComputeChannel.Settled` events in finalized blocks, attributed to the miner of each channel, over a rolling 24-hour window.
